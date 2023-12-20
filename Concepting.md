@@ -63,31 +63,30 @@ hebt die je in gedachten had.'
 ---
 ## Stock fotos
 
-![stock1](uploads/92bdf52763798e283e3ebb3cf0c78825/stock1.jpg)
+![stock1](https://github.com/ABNAmbr0/portfolio-abstract/assets/120992662/552cc8ce-2f03-44ed-84f2-3aae818c6166)
 
-![stock2](uploads/8c995aac81a0585ea578086f373e5c22/stock2.jpg)
+![stock2](https://github.com/ABNAmbr0/portfolio-abstract/assets/120992662/68631af1-a866-4d00-9bfb-4acd76604cd2)
 
-![stock3](uploads/6656d10fddbf666a477bb316ae69db4d/stock3.jpg)
+![stock3](https://github.com/ABNAmbr0/portfolio-abstract/assets/120992662/8a8441d4-7b26-4d93-9a11-3224d72c673b)
 
-![stock4](uploads/28c205335b86f807e9c0f1efcdadec55/stock4.jpg)
+![stock4](https://github.com/ABNAmbr0/portfolio-abstract/assets/120992662/1c07b4b2-5ede-40a4-9be0-9fa4ee47e000)
 
-![stock5](uploads/47e5e0be7fe543ccc9c90dea85a87ab1/stock5.jpg)
+![stock5](https://github.com/ABNAmbr0/portfolio-abstract/assets/120992662/849c608f-ec5c-43eb-8bea-93232a8b3bff)
 
-![stock6](uploads/ae45f0ff526e8dba1645ace01d81df1e/stock6.jpg)
+![stock6](https://github.com/ABNAmbr0/portfolio-abstract/assets/120992662/15262e64-7aed-4d4b-a0bf-73b7bf30f629)
 
 ---
 ## Conceptboards
 
-![Conceptboard](uploads/f5e2960dad30ef1a25a8eac8295abbcb/Conceptboard.png)
+![Conceptboard](https://github.com/ABNAmbr0/portfolio-abstract/assets/120992662/0cdc167a-83af-4ab6-acc9-cdb65e76ff29)
 
-![Conceptboard version 2](uploads/fe58af01c9b6588a6cfba3d43c9ee0af/conceptingv2.png)
+![Conceptboard version 2](https://github.com/ABNAmbr0/portfolio-abstract/assets/120992662/f12f249f-d004-437d-8997-8e718317c09b)
 
-![Conceptboard version 3](uploads/252e3b629542377f68ee4c1257aab1d2/conceptingv3.png)
-
+![Conceptboard version 3](https://github.com/ABNAmbr0/portfolio-abstract/assets/120992662/bf98e4f3-c250-4944-98de-57a06c634dc9)
 Final version
-![Conceptboard version 4](uploads/b19bac9c60bd2965a4f5d94362177bf6/FinalIteration.png)
+![Conceptboard version 4](https://github.com/ABNAmbr0/portfolio-abstract/assets/120992662/b954a283-e368-42c2-9820-f7dd2861d1a3)
 
 ---
 ### Proof of Concept video
 
-![POC_video](uploads/4eebd752278ac366e913102a649365c7/POC_video.mp4)
+![POC_video](https://github.com/ABNAmbr0/portfolio-abstract/assets/120992662/437d93f5-8820-422f-b907-e4dfd593e8a0)
