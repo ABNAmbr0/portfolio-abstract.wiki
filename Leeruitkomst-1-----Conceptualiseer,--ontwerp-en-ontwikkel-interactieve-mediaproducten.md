@@ -6,7 +6,7 @@ Je creëert aantrekkelijke concepten en vertaalt deze naar interactieve gevalide
  
 ---
 ## Bewijslast
-[Storytelling](https://git.fhict.nl/I512024/semester-3-media-design-individueel/-/wikis/Storytelling)
+[Storytelling](https://github.com/ABNAmbr0/portfolio-abstract/wiki/Storytelling)
 
 [Concepting](https://github.com/ABNAmbr0/portfolio-abstract/wiki/Concepting)
 
