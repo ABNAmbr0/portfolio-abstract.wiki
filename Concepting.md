@@ -87,6 +87,7 @@ Final version
 ![Conceptboard version 4](https://github.com/ABNAmbr0/portfolio-abstract/assets/120992662/b954a283-e368-42c2-9820-f7dd2861d1a3)
 
 ---
+
 ### Proof of Concept video
 
-![POC_video](https://github.com/ABNAmbr0/portfolio-abstract/assets/120992662/437d93f5-8820-422f-b907-e4dfd593e8a0)
+![POC_video](https://github.com/ABNAmbr0/portfolio-abstract/assets/120992662/2122f762-be7b-4a4c-829a-d7567d4bf2cd)
