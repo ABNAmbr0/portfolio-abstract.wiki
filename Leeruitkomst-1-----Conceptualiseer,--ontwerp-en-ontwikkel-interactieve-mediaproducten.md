@@ -10,4 +10,4 @@ Je creëert aantrekkelijke concepten en vertaalt deze naar interactieve gevalide
 
 [Concepting](https://github.com/ABNAmbr0/portfolio-abstract/wiki/Concepting)
 
-[Gebruikerstesten WanderUs](https://git.fhict.nl/I512024/semester-3-media-design-individueel/-/wikis/Gebruikerstesten-wanderus)
+[Gebruikerstesten WanderUs](https://github.com/ABNAmbr0/portfolio-abstract/wiki/Gebruikerstesten-WanderUs)
