@@ -8,6 +8,6 @@ Je creëert aantrekkelijke concepten en vertaalt deze naar interactieve gevalide
 ## Bewijslast
 [Storytelling](https://git.fhict.nl/I512024/semester-3-media-design-individueel/-/wikis/Storytelling)
 
-[Concepting](https://git.fhict.nl/I512024/semester-3-media-design-individueel/-/wikis/Concepting)
+[Concepting](https://github.com/ABNAmbr0/portfolio-abstract/wiki/Concepting)
 
 [Gebruikerstesten WanderUs](https://git.fhict.nl/I512024/semester-3-media-design-individueel/-/wikis/Gebruikerstesten-wanderus)
